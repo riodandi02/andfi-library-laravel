@@ -45,7 +45,7 @@ Aplikasi ini mengotomatisasi pengelolaan perpustakaan dengan pembagian hak akses
 Buat database baru di MySQL/phpMyAdmin bernama `perpus1`, lalu jalankan perintah berikut secara berurutan di terminal:
 
     # 1. Clone repositori
-    git clone [https://github.com/USERNAME_KAMU/andfi-library-laravel.git](https://github.com/USERNAME_KAMU/andfi-library-laravel.git)
+    git clone https://github.com/riodandi02/andfi-library-laravel.git
     cd andfi-library-laravel
 
     # 2. Install dependency PHP
