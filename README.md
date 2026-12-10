@@ -1,6 +1,6 @@
 # Andfi Library — Sistem Informasi Perpustakaan Berbasis Web
 
-**Andfi Library** adalah aplikasi Sistem Informasi Perpustakaan berbasis web yang dibangun menggunakan **Laravel 12** dan **Bootstrap 5**. Aplikasi ini dikembangkan untuk memenuhi Tugas Projek Akhir Mata Kuliah **Pemrograman Web 2 (22TIF0433)**, Program Studi S1 Teknik Informatika, Universitas Pamulang.
+**Andfi Library** adalah aplikasi Sistem Informasi Perpustakaan berbasis web yang dibangun menggunakan **Laravel 12** dan **Bootstrap 5**. Aplikasi ini dikembangkan untuk memenuhi Tugas Projek Akhir Mata Kuliah **Pemrograman Web 2** , Program Studi S1 Teknik Informatika, Universitas Pamulang.
 
 ---
 
@@ -9,7 +9,8 @@
 * **Nama:** Rio Dandi Mareto
 * **NIM:** 231011401544
 * **Program Studi:** S1 Teknik Informatika — Universitas Pamulang
-* **Mata Kuliah:** Pemrograman Web 2 (22TIF0433)
+* **Mata Kuliah:** Pemrograman Web 2
+* **Kelas:** 07TPLP023
 * **Dosen Pengampu:** Jaka Sutresna, S.Kom., M.Kom.
 
 ---
